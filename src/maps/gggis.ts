@@ -1,11 +1,10 @@
+import { Capabilities, MapLayer } from "@liuxspro/capgen";
 import {
-  Capabilities,
   default_service,
-  MapLayer,
   mercator_bbox,
   web_mercator_quad,
   world_crs84_quad_less,
-} from "@liuxspro/capgen";
+} from "@liuxspro/capgen/default";
 
 const satellite = new MapLayer(
   "Google Map - Satellite (谷谷地球)",

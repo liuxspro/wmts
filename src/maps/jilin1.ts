@@ -1,10 +1,5 @@
-import {
-  Capabilities,
-  MapLayer,
-  mercator_bbox,
-  Service,
-  web_mercator_quad,
-} from "@liuxspro/capgen";
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
+import { mercator_bbox, web_mercator_quad } from "@liuxspro/capgen/default";
 
 // https://www.jl1mall.com/rskit/MyRSservice 我的套件
 // https://www.jl1mall.com/rskit/RSsserviceManage 查看套件明细

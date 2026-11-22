@@ -1,13 +1,11 @@
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
 import {
-  Capabilities,
-  MapLayer,
   mercator_bbox,
-  Service,
   web_mercator_quad,
   web_mercator_quad_dpi96,
   world_crs84_quad,
   world_crs84_quad_dpi96,
-} from "@liuxspro/capgen";
+} from "@liuxspro/capgen/default";
 
 const debug_layer = new MapLayer(
   "测试瓦片 EPSG:3857",

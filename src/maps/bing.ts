@@ -1,10 +1,5 @@
-import {
-  Capabilities,
-  MapLayer,
-  mercator_bbox,
-  Service,
-  web_mercator_quad,
-} from "@liuxspro/capgen";
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
+import { mercator_bbox, web_mercator_quad } from "@liuxspro/capgen/default";
 
 const bing = new MapLayer(
   "Bing Virtual Earth",

@@ -2,14 +2,12 @@
  * See https://wiki.openstreetmap.org/wiki/Raster_tile_providers
  */
 
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
 import {
-  Capabilities,
-  MapLayer,
   mercator_bbox,
-  Service,
   web_mercator_quad,
   web_mercator_quad_hd,
-} from "@liuxspro/capgen";
+} from "@liuxspro/capgen/default";
 
 // OpenStreetMap's Standard tile layer
 const osm = new MapLayer(

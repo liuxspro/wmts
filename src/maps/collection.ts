@@ -1,12 +1,11 @@
 import { Capabilities, Service } from "@liuxspro/capgen";
 
 import { layers as osm } from "../maps/osm.ts";
-import { layers as google } from "../maps/google_map.ts";
-import { layers as amap } from "../maps/amap.ts";
+import { layers_by_provider } from "./common/common.ts";
 import { layers as haitu } from "../maps/shipxy.ts";
 import { layers as bing } from "../maps/bing.ts";
 import { tianditu_layers } from "./tianditu/main.ts";
-import { esri_layers } from "../maps/esri.ts";
+
 // import { gggis } from "../maps/gggis.ts";
 import { layers as yandex } from "../maps/yandex.ts";
 import { layers as geoq } from "../maps/geoq.ts";
@@ -28,12 +27,12 @@ export const service: Service = {
 
 export const collection = new Capabilities(service, [
   ...osm,
-  ...google,
-  ...amap,
+  ...layers_by_provider.google,
+  ...layers_by_provider.amap,
   ...haitu,
   ...bing,
   ...tianditu,
-  ...esri_layers,
+  ...layers_by_provider.esri,
   // ...gggis,
   ...yandex,
   ...geoq,

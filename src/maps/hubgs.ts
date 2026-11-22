@@ -1,11 +1,6 @@
-import {
-  BBox,
-  Capabilities,
-  GeoPoint,
-  MapLayer,
-  Service,
-  world_crs84_quad,
-} from "@liuxspro/capgen";
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
+import { world_crs84_quad } from "@liuxspro/capgen/default";
+import type { BBox } from "@liuxspro/geo";
 
 const BASE = "https://geocloud.hubgs.com/api/igs/rest/ogc/WMTSServer";
 
@@ -38,10 +33,7 @@ const tilesets = [
     id: "WMTS020101010007021",
     code: "I49C004002",
     title: "1：25万十堰市幅（I49C004002）地质图",
-    bbox: [[109.486858, 33.013723], [111.011211, 31.994741]] as [
-      GeoPoint,
-      GeoPoint,
-    ],
+    bbox: [[109.486858, 33.013723], [111.011211, 31.994741]] as BBox,
   },
   {
     id: "WMTS020101010007018",
@@ -53,10 +45,7 @@ const tilesets = [
     id: "WMTS020101010007015",
     code: "H49C002002",
     title: "1：25万建始县幅（H49C002002）地质图",
-    bbox: [[109.482056, 31.018476], [111.009155, 29.996748]] as [
-      GeoPoint,
-      GeoPoint,
-    ],
+    bbox: [[109.482056, 31.018476], [111.009155, 29.996748]] as BBox,
   },
   {
     id: "WMTS020101010007006",

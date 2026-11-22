@@ -16,15 +16,11 @@
  * 注意地质云的瓦片矩阵集的z比正常少1 {z-1}
  */
 
-import {
-  Capabilities,
-  GeoPoint,
-  MapLayer,
-  Service,
-  world_crs84_quad_less,
-} from "@liuxspro/capgen";
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
+import { world_crs84_quad_less } from "@liuxspro/capgen/default";
+import type { BBox } from "@liuxspro/geo";
 
-const china_bbox: [GeoPoint, GeoPoint] = [
+const china_bbox: BBox = [
   [73.49895477, 3.83254099], // 西南角 (LowerCorner)
   [135.08738708, 53.55849838], // 东北角 (UpperCorner)
 ];
