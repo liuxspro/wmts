@@ -7,14 +7,9 @@
  * https://s0.fjmap.net/img_fj_2025_his/wmts?TIME=2025-11-30%200%3A00%3A00&SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&layer=img_his&style=img_his&format=image%2Ftile&tilematrixset=Matrix_0
  */
 
-import {
-  BBox,
-  Capabilities,
-  cgcs2000_quad,
-  MapLayer,
-  Service,
-} from "@liuxspro/capgen";
-
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
+import { cgcs2000_quad } from "@liuxspro/capgen/default";
+import type { BBox } from "@liuxspro/geo";
 const fj_bbox: BBox = [
   [115.4958786070348, 23.013545965473952],
   [121.47440903584844, 29.032646732660623],

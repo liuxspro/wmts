@@ -1,7 +1,7 @@
 /**
  * 天地图省级历史影像合集
  *
- * 包含：江苏、北京、广东、上海、福建、湖南、河南、河北、山西、江西、新疆。
+ * 包含：江苏、北京、广东、上海、福建、湖南、河南、河北、山西、江西、新疆、辽宁。
  * 浙江、山东、温州因瓦片服务较特殊（需要 Referer、token 或自定义坐标系），
  * 不并入本合集，仍通过各自的路由单独提供服务。
  */
@@ -19,6 +19,7 @@ import { hebei_layers } from "./hebei/hebei.ts";
 import { shanxi_layers } from "./shanxi/shanxi.ts";
 import { jiangxi_layers } from "./jiangxi/jiangxi.ts";
 import { xinjiang_layers } from "./xinjiang/xinjiang.ts";
+import { liaoning_layers } from "./liaoning/liaoning.ts";
 
 export const service: Service = {
   title: "天地图 省级历史影像",
@@ -39,6 +40,7 @@ export const layers = [
   ...shanxi_layers,
   ...jiangxi_layers,
   ...xinjiang_layers,
+  ...liaoning_layers,
 ];
 
 export const collection = new Capabilities(service, layers).xml;

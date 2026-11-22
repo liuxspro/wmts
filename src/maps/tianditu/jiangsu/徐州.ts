@@ -9,13 +9,9 @@
  * http://221.229.211.117/DOM/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=BZ_DOM_24_QS&STYLE=BZ_DOM_24_QS&TILEMATRIXSET=BZ_DOM_24_QS_Matrix_0&TILEMATRIX=18&TILEROW=40587&TILECOL=216393
  */
 
-import {
-  BBox,
-  Capabilities,
-  MapLayer,
-  Service,
-  world_crs84_quad,
-} from "@liuxspro/capgen";
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
+import { world_crs84_quad } from "@liuxspro/capgen/default";
+import type { BBox } from "@liuxspro/geo";
 
 const xz_maps = {
   BZ_DOM_24_QS: "徐州 2024 年影像",

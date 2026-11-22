@@ -4,13 +4,9 @@
  * 瓦片坐标系 EPSG:4490
  */
 
-import {
-  BBox,
-  Capabilities,
-  cgcs2000_quad,
-  MapLayer,
-  Service,
-} from "@liuxspro/capgen";
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
+import { cgcs2000_quad } from "@liuxspro/capgen/default";
+import type { BBox } from "@liuxspro/geo";
 
 const host = "https://map4.shanghai-map.net/";
 const sh_bbox: BBox = [

@@ -1,12 +1,12 @@
 import beijing_maps from "./beijing.json" with { type: "json" };
 import {
-  type BBox,
   Capabilities,
   CRS84TileMatrixSet,
   MapLayer,
   Service,
   TileMatrix,
 } from "@liuxspro/capgen";
+import type { BBox } from "@liuxspro/geo";
 import { zoomToScale } from "./scale.ts";
 
 const beijing_bbox: BBox = [

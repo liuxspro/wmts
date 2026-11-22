@@ -1,13 +1,11 @@
 import { Hono } from "hono";
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
 import {
-  Capabilities,
-  MapLayer,
   mercator_bbox,
-  Service,
   web_mercator_quad,
   world_crs84_quad,
   world_crs84_quad_less,
-} from "@liuxspro/capgen";
+} from "@liuxspro/capgen/default";
 
 const app = new Hono();
 const service: Service = {

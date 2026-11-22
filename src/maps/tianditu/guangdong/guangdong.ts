@@ -3,15 +3,9 @@
  * https://guangdong.tianditu.gov.cn/GeoResourceCenter/index.html
  */
 
-import {
-  Capabilities,
-  cgcs2000_quad,
-  GeoPoint,
-  MapLayer,
-  Service,
-  web_mercator_quad,
-} from "@liuxspro/capgen";
-
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
+import { cgcs2000_quad, web_mercator_quad } from "@liuxspro/capgen/default";
+import type { BBox } from "@liuxspro/geo";
 import gd_maps from "./guangdong.json" with { type: "json" };
 interface GDMap {
   key: string;
@@ -27,7 +21,7 @@ const service: Service = {
   keywords: ["天地图", "广东", "历史影像"],
 };
 
-const gd_bbox: [GeoPoint, GeoPoint] = [
+const gd_bbox: BBox = [
   [106.875, 19.3111], // 西南角 (LowerCorner)
   [118.125, 27.0591], // 东北角 (UpperCorner)
 ];

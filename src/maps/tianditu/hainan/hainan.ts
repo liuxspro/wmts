@@ -9,14 +9,9 @@
  */
 
 import hainan_maps from "./hainan.json" with { type: "json" };
-import {
-  type BBox,
-  Capabilities,
-  MapLayer,
-  Service,
-  web_mercator_quad,
-} from "@liuxspro/capgen";
-
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
+import { web_mercator_quad } from "@liuxspro/capgen/default";
+import type { BBox } from "@liuxspro/geo";
 // 海南省范围，用于约束各景边界
 const hainan_bbox: BBox = [
   [108.5, 18.1],

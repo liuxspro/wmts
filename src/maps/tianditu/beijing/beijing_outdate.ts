@@ -5,13 +5,9 @@
  * See: https://iportal.supermap.io/iportal/help/html/zh/mergedProjects/SuperMapiServerRESTAPI/root/maps/map/zxyTileImage/zxyTileImage.htm
  */
 
-import {
-  BBox,
-  Capabilities,
-  MapLayer,
-  Service,
-  web_mercator_quad,
-} from "@liuxspro/capgen";
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
+import { web_mercator_quad } from "@liuxspro/capgen/default";
+import type { BBox } from "@liuxspro/geo";
 
 const beijing_maps = {
   tdt_img_202203: "北京 - 2022年03月影像",

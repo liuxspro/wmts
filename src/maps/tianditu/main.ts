@@ -1,11 +1,9 @@
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
 import {
-  Capabilities,
   cgcs2000_quad,
-  MapLayer,
   mercator_bbox,
-  Service,
   web_mercator_quad,
-} from "@liuxspro/capgen";
+} from "@liuxspro/capgen/default";
 
 const tianditu_w = {
   vec_w: "天地图 - 矢量地图（EPSG:3857）",

@@ -3,13 +3,9 @@
  */
 
 import shanxi_maps from "./shanxi.json" with { type: "json" };
-import {
-  type BBox,
-  Capabilities,
-  cgcs2000_quad,
-  MapLayer,
-  Service,
-} from "@liuxspro/capgen";
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
+import { cgcs2000_quad } from "@liuxspro/capgen/default";
+import type { BBox } from "@liuxspro/geo";
 
 const shanxi_bbox: BBox = [
   [110.22954600, 34.58395000],

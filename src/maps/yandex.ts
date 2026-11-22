@@ -1,10 +1,8 @@
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
 import {
-  Capabilities,
-  MapLayer,
-  Service,
   world_mercator_bbox,
   world_mercator_quad,
-} from "@liuxspro/capgen";
+} from "@liuxspro/capgen/default";
 
 const yandex_sat = new MapLayer(
   "Yandex - Satellite",

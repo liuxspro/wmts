@@ -7,14 +7,9 @@
  */
 
 import xinjiang_maps from "./xinjiang.json" with { type: "json" };
-import {
-  type BBox,
-  Capabilities,
-  cgcs2000_quad,
-  MapLayer,
-  Service,
-} from "@liuxspro/capgen";
-
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
+import { cgcs2000_quad } from "@liuxspro/capgen/default";
+import type { BBox } from "@liuxspro/geo";
 // 新疆维吾尔自治区范围，用于约束各图层边界
 const xinjiang_bbox: BBox = [
   [73.4, 34.3],

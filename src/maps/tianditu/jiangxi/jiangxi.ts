@@ -7,13 +7,9 @@
  */
 
 import jiangxi_maps from "./jiangxi.json" with { type: "json" };
-import {
-  type BBox,
-  Capabilities,
-  cgcs2000_quad,
-  MapLayer,
-  Service,
-} from "@liuxspro/capgen";
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
+import { cgcs2000_quad } from "@liuxspro/capgen/default";
+import type { BBox } from "@liuxspro/geo";
 
 // 江西省范围，用于约束各图层边界
 const jiangxi_bbox: BBox = [

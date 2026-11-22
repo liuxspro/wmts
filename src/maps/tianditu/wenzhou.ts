@@ -1,11 +1,12 @@
 import {
-  BBox,
   Capabilities,
   CRS84TileMatrixSet,
-  default_service,
   MapLayer,
   TileMatrix,
 } from "@liuxspro/capgen";
+
+import { default_service } from "@liuxspro/capgen/default";
+import type { BBox } from "@liuxspro/geo";
 
 const wz_bbox: BBox = [
   [118.12500556109484, 25.312498793347345], // 西南角 (LowerCorner)

@@ -1,7 +1,5 @@
 import debug from "./maps/debug.ts";
-import esri from "./maps/esri.ts";
-import amap from "./maps/amap.ts";
-import { cap as google } from "./maps/google_map.ts";
+import { capabilities } from "./maps/common/common.ts";
 import { cap as shipxy } from "./maps/shipxy.ts";
 import { cap as beijing } from "./maps/tianditu/beijing/beijing_outdate.ts";
 import { cap as gggis } from "./maps/gggis.ts";
@@ -12,11 +10,11 @@ import { collection as tianditu_province } from "./maps/tianditu/collection.ts";
 
 export const maps = {
   debug,
-  google,
+  google: capabilities.google,
   shipxy,
-  amap,
+  amap: capabilities.amap,
   beijing,
-  esri,
+  esri: capabilities.esri,
   gggis,
   jl,
   yandex,

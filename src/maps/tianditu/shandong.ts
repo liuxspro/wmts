@@ -5,14 +5,9 @@
  * 瓦片模板 https://service.sdmap.gov.cn/hisimage/weipianjn202503?tk=<tk>&layer=c&style=c&tilematrixset=c&Service=WMTS&Request=GetTile&TileMatrix=18&TileCol=216343&TileRow=38819
  */
 
-import {
-  BBox,
-  Capabilities,
-  cgcs2000_quad,
-  MapLayer,
-  Service,
-} from "@liuxspro/capgen";
-
+import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
+import { cgcs2000_quad } from "@liuxspro/capgen/default";
+import type { BBox } from "@liuxspro/geo";
 const host = "https://service.sdmap.gov.cn/hisimage";
 const sd_bbox: BBox = [
   [114.2298, 33.9389], // 西南角 (LowerCorner)

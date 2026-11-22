@@ -1,11 +1,6 @@
-import {
-  BBox,
-  Capabilities,
-  cgcs2000_quad,
-  default_service,
-  MapLayer,
-} from "@liuxspro/capgen";
-
+import { Capabilities, MapLayer } from "@liuxspro/capgen";
+import { cgcs2000_quad, default_service } from "@liuxspro/capgen/default";
+import type { BBox } from "@liuxspro/geo";
 const jl_bbox: BBox = [
   [121.149676, 39.533551], // 西南角 (LowerCorner)
   [131.791571, 47.134905], // 东北角 (UpperCorner)

@@ -1,6 +1,5 @@
 import hunan_maps from "./hunan.json" with { type: "json" };
 import {
-  type BBox,
   Capabilities,
   CRS84TileMatrixSet,
   MapLayer,
@@ -8,6 +7,7 @@ import {
   TileMatrix,
 } from "@liuxspro/capgen";
 import { zoom_to_scale } from "@liuxspro/geo";
+import type { BBox } from "@liuxspro/geo";
 
 const hn_bbox: BBox = [
   [108.78311200, 24.63442600],
