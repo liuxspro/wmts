@@ -7,6 +7,7 @@ import { getConfig as get_henan_config } from "./maps/tianditu/henan/get_config.
 import { getConfig as get_jiangxi_config } from "./maps/tianditu/jiangxi/get_config.ts";
 import { getConfig as get_xinjiang_config } from "./maps/tianditu/xinjiang/get_config.ts";
 import { getConfig as get_hainan_config } from "./maps/tianditu/hainan/get_config.ts";
+import { getConfig as get_liaoning_config } from "./maps/tianditu/liaoning/get_config.ts";
 
 async function create_dist_dir() {
   try {
@@ -126,6 +127,17 @@ async function main() {
     );
   } catch (err) {
     console.error("获取海南配置失败，跳过:", err);
+  }
+
+  try {
+    console.log("Getting liaoning maps...");
+    const liaoning_maps = await get_liaoning_config();
+    await Deno.writeTextFile(
+      `./src/maps/tianditu/liaoning/liaoning.json`,
+      JSON.stringify(liaoning_maps, null, 2),
+    );
+  } catch (err) {
+    console.error("获取辽宁配置失败，跳过:", err);
   }
 
   await create_dist_dir();

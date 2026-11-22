@@ -1,0 +1,296 @@
+[
+  {
+    "name": "辽宁卫星影像图2026年8月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServerNew/geoscene/rest/services/%E5%8E%86%E5%B9%B4%E5%BD%B1%E5%83%8F/LNWX_DOM_C_202608_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2026年7月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServerNew/geoscene/rest/services/%E5%8E%86%E5%B9%B4%E5%BD%B1%E5%83%8F/LNWX_DOM_C_202607_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2026年6月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServerNew/geoscene/rest/services/%E5%8E%86%E5%B9%B4%E5%BD%B1%E5%83%8F/LNWX_DOM_C_202606_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2026年5月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_202605_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2026年4月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_202604_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2025年10月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_202510_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2025年9月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_202509_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2025年8月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_202508_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2025年7月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_202507_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2025年6月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_202506_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2025年5月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_202505_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2025年4月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_202504_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2025年0.5米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_2025_5/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2024年10月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_W_202410/MapServer",
+    "crs": "3857",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2024年8月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_W_202408/MapServer",
+    "crs": "3857",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2024年6月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_W_202406/MapServer",
+    "crs": "3857",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2024年4月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_W_202404/MapServer",
+    "crs": "3857",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省影像2024年墨卡托",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_W_2024/MapServer",
+    "crs": "3857",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省影像2024年",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_2024/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2024年0.5米_墨卡托",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LN_2024_DOM_WX/MapServer",
+    "crs": "3857",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2024年1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_2024_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2024年0.5米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DON_C_2024_5/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2023年1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_2023_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省影像2023年",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_2023/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2023年0.5米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_2023_5/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省影像2022年",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_2022/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2022年1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_2022_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁卫星影像图2022年0.5米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_2022_5/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省影像2021年",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_2021/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省影像2020年",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_2020/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省影像2019年",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_2019/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省影像2018年",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_2018/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省影像2017年",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_2017/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省影像2016年",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_2016/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省影像2015年",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_2015/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省影像2014年",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_2014/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省影像2013年",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_2013/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省影像1990年",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DOM_1990/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省矢量图",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_VEC_2020_BaseMap/MapServer",
+    "crs": "4490",
+    "levelOffset": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省地图（晕渲版）",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_VEC_2016_BaseMap_C/MapServer",
+    "crs": "4490",
+    "levelOffset": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "辽宁省地势图",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_DEM/MapServer",
+    "crs": "4490",
+    "levelOffset": 1,
+    "maxZoom": 11
+  },
+  {
+    "name": "辽宁省地图（灰色版）",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_VEC_2016_BaseMap_H/MapServer",
+    "crs": "4490",
+    "levelOffset": 1,
+    "maxZoom": 18
+  }
+]
