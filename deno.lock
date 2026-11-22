@@ -1,24 +1,26 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@es-toolkit/es-toolkit@^1.45.1": "1.49.0",
+    "jsr:@es-toolkit/es-toolkit@^1.45.1": "1.45.1",
     "jsr:@hono/hono@^4.13.8": "4.13.8",
-    "jsr:@liuxspro/capgen@~0.3.2": "0.3.2",
+    "jsr:@liuxspro/capgen@0.3.4": "0.3.4",
+    "jsr:@liuxspro/capgen@~0.3.4": "0.3.4",
     "jsr:@liuxspro/geo@~0.3.2": "0.3.2",
     "jsr:@liuxspro/libs@~0.1.16": "0.1.16",
-    "npm:minijinja-js@^2.15.1": "2.21.0"
+    "npm:minijinja-js@^2.15.1": "2.24.0"
   },
   "jsr": {
-    "@es-toolkit/es-toolkit@1.49.0": {
-      "integrity": "65c5efb21703a5c7c4367d4428e2495d209804278ae32dd04d7a663a3104a40b"
+    "@es-toolkit/es-toolkit@1.45.1": {
+      "integrity": "fcfce61ab4ac4db2fd45841ac86f6101b271d4e3a094dc7edbb14fd41289471b"
     },
     "@hono/hono@4.13.8": {
       "integrity": "bbb566d9ebb81e74c0d7eeff1f9221ba9f3fda6f1832e5ca66cbddcecb2f7fec"
     },
-    "@liuxspro/capgen@0.3.2": {
-      "integrity": "366a5e5839df7d6a2495a6bffdcb4a424f5adb59affac4819889ce4b8c72d4e8",
+    "@liuxspro/capgen@0.3.4": {
+      "integrity": "fc531e891a5c6fa01f211e9f74f96afcb3a364a9b6e3c18d82f24373a5ae5772",
       "dependencies": [
         "jsr:@es-toolkit/es-toolkit",
+        "jsr:@liuxspro/geo",
         "npm:minijinja-js"
       ]
     },
@@ -33,14 +35,14 @@
     }
   },
   "npm": {
-    "minijinja-js@2.21.0": {
-      "integrity": "sha512-JUJUe3maztFClGP0E156npg5x62GlIl3sE42oi3Hon0uj9KzXOaKhKbi/euTB7tNPVTtRCnXFFOI1Bsyt7q1hA=="
+    "minijinja-js@2.24.0": {
+      "integrity": "sha512-pqiv3Eguce6Bnr3R1kZ6nVo0mL13kmGbpVlphFL/S6Ha8baMi8GN2EoBvI8amVu8XQT3cYrYB11w6kxeD9CZhQ=="
     }
   },
   "workspace": {
     "dependencies": [
       "jsr:@hono/hono@^4.13.8",
-      "jsr:@liuxspro/capgen@~0.3.2",
+      "jsr:@liuxspro/capgen@~0.3.4",
       "jsr:@liuxspro/geo@~0.3.2",
       "jsr:@liuxspro/libs@~0.1.16"
     ]
