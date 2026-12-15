@@ -37,6 +37,18 @@
   },
   {
     "serialNo": 1,
+    "id": 97,
+    "name": "2017年影像",
+    "serUrl": "https://beijing.tianditu.gov.cn/bjIMG2017",
+    "infType": 1,
+    "lrName": "影像地图",
+    "years": 93,
+    "tileMatrix": "",
+    "tileStyle": "default",
+    "layerType": ""
+  },
+  {
+    "serialNo": 1,
     "id": 92,
     "name": "2018年6月影像",
     "serUrl": "https://beijing.tianditu.gov.cn/bjimgsREST201806",
@@ -127,6 +139,18 @@
     "infType": 1,
     "lrName": "影像地图",
     "years": 80,
+    "tileMatrix": "",
+    "tileStyle": "default",
+    "layerType": ""
+  },
+  {
+    "serialNo": 1,
+    "id": 96,
+    "name": "2026年6月影像",
+    "serUrl": "https://beijing.tianditu.gov.cn/bjIMG2026",
+    "infType": 1,
+    "lrName": "影像地图",
+    "years": 89,
     "tileMatrix": "",
     "tileStyle": "default",
     "layerType": ""
