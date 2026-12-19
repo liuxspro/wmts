@@ -8,6 +8,7 @@ import { getConfig as get_jiangxi_config } from "./maps/tianditu/jiangxi/get_con
 import { getConfig as get_xinjiang_config } from "./maps/tianditu/xinjiang/get_config.ts";
 import { getConfig as get_hainan_config } from "./maps/tianditu/hainan/get_config.ts";
 import { getConfig as get_liaoning_config } from "./maps/tianditu/liaoning/get_config.ts";
+import { getConfig as get_guizhou_config } from "./maps/tianditu/guizhou/get_config.ts";
 
 async function create_dist_dir() {
   try {
@@ -138,6 +139,17 @@ async function main() {
     );
   } catch (err) {
     console.error("获取辽宁配置失败，跳过:", err);
+  }
+
+  try {
+    console.log("Getting guizhou maps...");
+    const guizhou_maps = await get_guizhou_config();
+    await Deno.writeTextFile(
+      `./src/maps/tianditu/guizhou/guizhou.json`,
+      JSON.stringify(guizhou_maps, null, 2),
+    );
+  } catch (err) {
+    console.error("获取贵州配置失败，跳过:", err);
   }
 
   await create_dist_dir();

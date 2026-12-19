@@ -1,0 +1,262 @@
+[
+  {
+    "name": "2026年上半年影像",
+    "layer": "GZS2026DOM1",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2026DOM1/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.5026089847089,
+      24.57681432366369,
+      109.64084029197704,
+      29.23411354422567
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2025年亚米级影像",
+    "layer": "GZS2025DOM3",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2025DOM3/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.59306782484066,
+      24.617150723934152,
+      109.5999138057233,
+      29.22936201095579
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2025年下半年影像",
+    "layer": "GZS2025DOM2",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2025DOM2/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.38217511773121,
+      24.443426728248575,
+      109.80588734149944,
+      29.337247163057306
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2025年上半年影像",
+    "layer": "GZS2025DOM1",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2025DOM1/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.50263983011257,
+      24.576838463544824,
+      109.6408134698869,
+      29.23411488533018
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2024年亚米级影像",
+    "layer": "GZS2024DOM3",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2024DOM3/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.49837109446537,
+      24.581995010375955,
+      109.59590122103702,
+      29.250980615615823
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2024年下半年影像",
+    "layer": "GZS2024DOM2",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2024DOM2/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.50263983011257,
+      24.576838463544824,
+      109.6408134698869,
+      29.23411488533018
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2024年上半年影像",
+    "layer": "GZS2024DOM1",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2024DOM1/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.50261300802242,
+      24.57737088203428,
+      109.64082822203648,
+      29.23410817980764
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2023年亚米级影像",
+    "layer": "GZS2023YMJDOM1",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2023YMJDOM1/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.49837109446537,
+      24.581990987062433,
+      109.59590122103702,
+      29.250980615615823
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2023年下半年影像",
+    "layer": "GZS2023DOM2",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2023DOM2/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.59911754727375,
+      24.6216259896755,
+      109.55637082457554,
+      29.224615842103937
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2023年上半年影像",
+    "layer": "GZS2023DOM1",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2023DOM1/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.05480346083652,
+      24.25014004111288,
+      110.21963417530071,
+      29.585999250411966
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2022年亚米级影像",
+    "layer": "GZS2022DOM3",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2022DOM3/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.37803512811672,
+      24.549108445644357,
+      109.62328657507908,
+      29.307233244180658
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2021年亚米级影像",
+    "layer": "GZS2021DOM3",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2021DOM3/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.49698439240467,
+      24.500575214624384,
+      109.68534752726566,
+      29.402898252010324
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2020年亚米级影像",
+    "layer": "GZS2020DOM3",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2020DOM3/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.59218537807476,
+      24.591252654790857,
+      109.57454547286045,
+      29.227441549301126
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2020年下半年影像",
+    "layer": "GZS2020DOM2",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2020DOM2/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.53073731064808,
+      24.49165955185888,
+      109.66544821858417,
+      29.354232251644113
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2020年上半年影像",
+    "layer": "GZS2020DOM1",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2020DOM1/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.54472905397427,
+      24.60616573691366,
+      109.62173625826847,
+      29.241260290145853
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2019年下半年影像",
+    "layer": "GZS2019DOM2",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2019DOM2/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.59941661357891,
+      24.621898233890512,
+      109.59386408329021,
+      29.224343597888925
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2019年上半年影像",
+    "layer": "GZS2019DOM1",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2019DOM1/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.53925868868839,
+      24.47445049881933,
+      109.7460848093034,
+      29.334257841110208
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2018年下半年影像",
+    "layer": "GZS2018DOM2",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2018DOM2/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.59361901879322,
+      24.620490074157694,
+      109.55997839570057,
+      29.225581437349298
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2018年上半年影像",
+    "layer": "GZS2018DOM1",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2018DOM1/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.24602216482174,
+      24.10986855626104,
+      110.20908102393162,
+      29.63613376021383
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  },
+  {
+    "name": "2000年影像",
+    "layer": "GZS2000DOM",
+    "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2000DOM/MapServer/WMTS",
+    "matrixSet": "default",
+    "bbox": [
+      103.59911754727375,
+      24.6216259896755,
+      109.55637082457554,
+      29.224615842103937
+    ],
+    "key": "636a4efd37d24a0cad0beb93a3afd3ab"
+  }
+]
