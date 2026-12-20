@@ -1,0 +1,362 @@
+[
+  {
+    "name": "甘肃省2025年影像",
+    "releaseTime": "2026",
+    "layer": "img2025",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2025/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2026年0.8m影像",
+    "releaseTime": "202608",
+    "layer": "img2026_08",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2026_08/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2026年第二季度2m影像",
+    "releaseTime": "202606",
+    "layer": "img2026_02",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2026_02/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2026年第一季度2m影像",
+    "releaseTime": "202603",
+    "layer": "img2026_01",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2026_01/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2024年影像",
+    "releaseTime": "2025",
+    "layer": "img2024",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2024/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2025年第四季度2m影像",
+    "releaseTime": "202512",
+    "layer": "img2025_04",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2025_04/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2025年第三季度2m影像",
+    "releaseTime": "202509",
+    "layer": "img2025_03",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2025_03/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2025年0.8m影像",
+    "releaseTime": "202508",
+    "layer": "img2025_08",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2025_08/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2025年第二季度2m影像",
+    "releaseTime": "202506",
+    "layer": "img2025_02",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2025_02/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2025年第一季度2m影像",
+    "releaseTime": "202503",
+    "layer": "img2025_01",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2025_01/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2024年第四季度2m影像",
+    "releaseTime": "202412",
+    "layer": "img2024_04",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2024_04/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2024年第三季度2m影像",
+    "releaseTime": "202409",
+    "layer": "img2024_03",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2024_03/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2024年0.8m影像",
+    "releaseTime": "202408",
+    "layer": "img2024_08",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2024_08/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2024年第二季度2m影像",
+    "releaseTime": "202406",
+    "layer": "img2024_02",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2024_02/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2024年第一季度2m影像",
+    "releaseTime": "202403",
+    "layer": "img_c_202401",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_202401/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2023年影像",
+    "releaseTime": "2023",
+    "layer": "img_c_2023",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_2023/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2023年第四季度2m影像",
+    "releaseTime": "202312",
+    "layer": "img_c_202304",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_202304/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 5,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2023年第三季度2m影像(分幅)",
+    "releaseTime": "202309",
+    "layer": "img2023_03ff",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2023_03ff/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 17
+  },
+  {
+    "name": "甘肃省2023年第三季度2m影像",
+    "releaseTime": "202308",
+    "layer": "img_c_202303",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_202303/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 5,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2023年第二季度2m影像(分幅)",
+    "releaseTime": "202306",
+    "layer": "img2023_02ff",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2023_02ff/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2023年第二季度2m影像",
+    "releaseTime": "202305",
+    "layer": "img_c_202302",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_202302/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 11,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2023年第一季度2m影像",
+    "releaseTime": "202303",
+    "layer": "img_c_202301",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_202301/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 11,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2023年0.5m影像",
+    "releaseTime": "202301",
+    "layer": "img2023_0.5",
+    "url": "https://gansu.tianditu.gov.cn/serviceoperations/wmtsoperations/img2023_0.5/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2022年影像",
+    "releaseTime": "2022",
+    "layer": "img_c_2022",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_2022/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2022年第三季度2m影像",
+    "releaseTime": "202209",
+    "layer": "img_c_202203",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_202203/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 11,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2022年第二季度2m影像",
+    "releaseTime": "202206",
+    "layer": "img_c_202202",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_202202/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 11,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2022年第二季度0.8m影像",
+    "releaseTime": "202203",
+    "layer": "img_c_tdt202202_0.8",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_tdt202202_0.8/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 15,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2022年第一季度2m影像",
+    "releaseTime": "202201",
+    "layer": "img_c_202201",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_202201/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 11,
+    "maxZoom": 15
+  },
+  {
+    "name": "甘肃省2021年影像",
+    "releaseTime": "2021",
+    "layer": "img_c_2021",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_2021/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2021年第四季度2m影像",
+    "releaseTime": "202112",
+    "layer": "img_c_202104",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_202104/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 11,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2021年第三季度2m影像",
+    "releaseTime": "202109",
+    "layer": "img_c_202103",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_202103/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 11,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2021年第二季度2m影像",
+    "releaseTime": "202106",
+    "layer": "img_c_202102",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_202102/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 11,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2021年第一季度2m影像",
+    "releaseTime": "202103",
+    "layer": "img_c_202101",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_202101/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 11,
+    "maxZoom": 16
+  },
+  {
+    "name": "甘肃省2020年影像",
+    "releaseTime": "2020",
+    "layer": "img_c_2020",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_2020/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2019年影像",
+    "releaseTime": "2019",
+    "layer": "img_c_2019",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_2019/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2018年影像",
+    "releaseTime": "2018",
+    "layer": "img_c_2018",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_2018/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2017年影像",
+    "releaseTime": "2017",
+    "layer": "img_c_2017",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_2017/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2016年影像",
+    "releaseTime": "2016",
+    "layer": "img_c_2016",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_2016/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2014年影像",
+    "releaseTime": "2014",
+    "layer": "img_c_2014",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/img_c_2014/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "name": "甘肃省2000年影像",
+    "releaseTime": "2000",
+    "layer": "2000year_img_c",
+    "url": "https://gansu.tianditu.gov.cn/fmserver/service/2000year_img_c/wmts",
+    "matrixSet": "default028mm",
+    "minZoom": 1,
+    "maxZoom": 15
+  }
+]

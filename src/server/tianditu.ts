@@ -18,6 +18,7 @@ import 新疆 from "../maps/tianditu/xinjiang/xinjiang.ts";
 import 海南 from "../maps/tianditu/hainan/hainan.ts";
 import 辽宁 from "../maps/tianditu/liaoning/liaoning.ts";
 import 贵州 from "../maps/tianditu/guizhou/guizhou.ts";
+import 甘肃 from "../maps/tianditu/gansu/gansu.ts";
 import 省级合集 from "../maps/tianditu/collection.ts";
 
 const app = new Hono();
@@ -65,6 +66,7 @@ app.route("/xinjiang", create_router(新疆));
 app.route("/hainan", create_router(海南));
 app.route("/liaoning", create_router(辽宁));
 app.route("/guizhou", create_router(贵州));
+app.route("/gansu", create_router(甘肃));
 app.route("/collection", create_router(省级合集));
 
 app.get("/wenzhou", (c) => {
