@@ -20,6 +20,7 @@ import { shanxi_layers } from "./shanxi/shanxi.ts";
 import { jiangxi_layers } from "./jiangxi/jiangxi.ts";
 import { xinjiang_layers } from "./xinjiang/xinjiang.ts";
 import { liaoning_layers } from "./liaoning/liaoning.ts";
+import { gansu_layers } from "./gansu/gansu.ts";
 
 export const service: Service = {
   title: "天地图 省级历史影像",
@@ -41,6 +42,7 @@ export const layers = [
   ...jiangxi_layers,
   ...xinjiang_layers,
   ...liaoning_layers,
+  ...gansu_layers,
 ];
 
 export const collection = new Capabilities(service, layers).xml;
