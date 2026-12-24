@@ -1,5 +1,19 @@
 [
   {
+    "name": "2026影像11月2米",
+    "layer": "img_c_202611",
+    "url": "https://xinjiang.tianditu.gov.cn/v/adf-web-mapservicepublishweb/wmtsoperations/img_c_202611/wmts",
+    "matrixSet": "default028mm",
+    "bbox": [
+      -180,
+      -90,
+      180,
+      90
+    ],
+    "startLevel": 0,
+    "endLevel": 16
+  },
+  {
     "name": "2026影像10月2米",
     "layer": "2026img10_2m",
     "url": "https://xinjiang.tianditu.gov.cn/v/adf-web-mapservicepublishweb/wmtsoperations/2026img10_2m/wmts",
