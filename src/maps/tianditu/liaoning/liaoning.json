@@ -1,5 +1,12 @@
 [
   {
+    "name": "辽宁卫星影像图2026年10月1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServerNew/geoscene/rest/services/%E5%8E%86%E5%B9%B4%E5%BD%B1%E5%83%8F/LNWX_DOM_C_202610_10/MapServer",
+    "crs": "4490",
+    "levelOffset": 0,
+    "maxZoom": 18
+  },
+  {
     "name": "辽宁卫星影像图2026年9月1米",
     "url": "https://liaoning.tianditu.gov.cn/OneMapServerNew/geoscene/rest/services/%E5%8E%86%E5%B9%B4%E5%BD%B1%E5%83%8F/LNWX_DOM_C_202609_10/MapServer",
     "crs": "4490",
@@ -189,15 +196,15 @@
     "maxZoom": 18
   },
   {
-    "name": "辽宁卫星影像图2022年0.5米",
-    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_2022_5/MapServer",
+    "name": "辽宁卫星影像图2022年1米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_2022_10/MapServer",
     "crs": "4490",
     "levelOffset": 0,
     "maxZoom": 18
   },
   {
-    "name": "辽宁卫星影像图2022年1米",
-    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_2022_10/MapServer",
+    "name": "辽宁卫星影像图2022年0.5米",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNWX_DOM_C_2022_5/MapServer",
     "crs": "4490",
     "levelOffset": 0,
     "maxZoom": 18
@@ -273,15 +280,15 @@
     "maxZoom": 18
   },
   {
-    "name": "辽宁省矢量图",
-    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_VEC_2020_BaseMap/MapServer",
+    "name": "辽宁省地图（晕渲版）",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_VEC_2016_BaseMap_C/MapServer",
     "crs": "4490",
     "levelOffset": 1,
     "maxZoom": 18
   },
   {
-    "name": "辽宁省地图（晕渲版）",
-    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_VEC_2016_BaseMap_C/MapServer",
+    "name": "辽宁省矢量图",
+    "url": "https://liaoning.tianditu.gov.cn/OneMapServer/rest/services/LNMap_VEC_2020_BaseMap/MapServer",
     "crs": "4490",
     "levelOffset": 1,
     "maxZoom": 18
