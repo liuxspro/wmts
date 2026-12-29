@@ -1,6 +1,6 @@
 /**
  * 影像上海：https://shanghai.tianditu.gov.cn/theme-image/
- * 瓦片URL：https://map4.shanghai-map.net/arcgis/rest/services/shyx2023/MapServer/tile/11/335/1711
+ * 瓦片URL：https://map4.shanghai-map.net:6443/geoscene/rest/services/shyx2023/MapServer/tile/11/335/1711
  * 瓦片坐标系 EPSG:4490
  */
 
@@ -8,13 +8,26 @@ import { Capabilities, MapLayer, Service } from "@liuxspro/capgen";
 import { cgcs2000_quad } from "@liuxspro/capgen/default";
 import type { BBox } from "@liuxspro/geo";
 
-const host = "https://map4.shanghai-map.net/";
+const host = "https://map4.shanghai-map.net:6443";
 const sh_bbox: BBox = [
   [120.8524133429014000, 30.6803683617105207],
   [122.1167143514860811, 31.8750219724860386],
 ];
 
-const sh_maps = [
+const sh_1948_bbox: BBox = [
+  [121.325321, 31.101205],
+  [121.676016, 31.388179],
+];
+
+const sh_1979_bbox: BBox = [
+  [121.072564, 30.932959],
+  [122.012573, 31.907315],
+];
+
+type ShMap = { name: string; id: string; bbox?: BBox };
+
+const sh_maps: ShMap[] = [
+  { name: "2026年", id: "shyx2026" },
   { name: "2025年", id: "shyx2025" },
   { name: "2024年", id: "shyx2024" },
   { name: "2023年", id: "shyx2023" },
@@ -26,8 +39,8 @@ const sh_maps = [
   { name: "2017年", id: "shyx2017" },
   { name: "2015年", id: "shyx2015" },
   { name: "1999年", id: "shyx1999" },
-  { name: "1979年", id: "shyx1979" },
-  { name: "1948年", id: "shyx1948" },
+  { name: "1979年", id: "shyx1979", bbox: sh_1979_bbox },
+  { name: "1948年", id: "shyx1948", bbox: sh_1948_bbox },
 ];
 
 export const sh_layers = sh_maps.map((map) => {
@@ -35,9 +48,9 @@ export const sh_layers = sh_maps.map((map) => {
     `上海 ${map.name}影像`,
     `${map.name}`,
     map.id,
-    sh_bbox,
+    map.bbox ?? sh_bbox,
     cgcs2000_quad,
-    `${host}arcgis/rest/services/${map.id}/MapServer/tile/{z}/{y}/{x}`,
+    `${host}/geoscene/rest/services/${map.id}/MapServer/tile/{z}/{y}/{x}`,
     "image/jpeg",
   );
 });
