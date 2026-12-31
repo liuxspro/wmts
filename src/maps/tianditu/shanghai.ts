@@ -23,6 +23,15 @@ const sh_1979_bbox: BBox = [
   [121.072564, 30.932959],
   [122.012573, 31.907315],
 ];
+const sh_1987_bbox: BBox = [
+  [121.28833897, 30.69930702],
+  [121.96546363, 31.25947379],
+];
+
+const sh_1995_bbox: BBox = [
+  [121.43730639, 31.11173750],
+  [121.85219914, 31.39736099],
+];
 
 type ShMap = { name: string; id: string; bbox?: BBox };
 
@@ -38,7 +47,10 @@ const sh_maps: ShMap[] = [
   { name: "2018年", id: "shyx2018" },
   { name: "2017年", id: "shyx2017" },
   { name: "2015年", id: "shyx2015" },
+  { name: "2012年", id: "shyx2012" },
   { name: "1999年", id: "shyx1999" },
+  { name: "1995年", id: "shyx1995", bbox: sh_1995_bbox },
+  { name: "1987年", id: "shyx1987", bbox: sh_1987_bbox },
   { name: "1979年", id: "shyx1979", bbox: sh_1979_bbox },
   { name: "1948年", id: "shyx1948", bbox: sh_1948_bbox },
 ];
