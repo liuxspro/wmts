@@ -44,10 +44,10 @@
     "url": "https://gzimageservice.cn/arcgis/rest/services/GZS2025DOM1/MapServer/WMTS",
     "matrixSet": "default",
     "bbox": [
-      103.50263983011257,
-      24.576838463544824,
-      109.6408134698869,
-      29.23411488533018
+      103.5026,
+      24.5768,
+      109.6408,
+      29.2341
     ],
     "key": "636a4efd37d24a0cad0beb93a3afd3ab"
   },
